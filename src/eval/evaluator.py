@@ -9,7 +9,7 @@ from tqdm import tqdm
 from transformers import AutoTokenizer, AutoModelForCausalLM
 from zeus.monitor import ZeusMonitor
 
-from src.models.opt.modeling_opt_single_head_fixed_exit import OPTFixedEESingleHead
+from src.models.opt.modeling_opt_single_head_fixed_exit import OPTEESingleHead as OPTFixedEESingleHead
 
 
 class Evaluator:
