@@ -1,0 +1,48 @@
+{
+  "exit_index": 7,
+  "codebleu": {
+    "codebleu": 0.31729770479159014,
+    "ngram_match_score": 0.21048480986273896,
+    "weighted_ngram_match_score": 0.24257524099281183,
+    "syntax_match_score": 0.3669329073482428,
+    "dataflow_match_score": 0.44919786096256686
+  },
+  "chrf": {
+    "score": 27.994852690575495,
+    "char_order": 6,
+    "word_order": 0,
+    "beta": 2
+  },
+  "rouge": {
+    "rouge1": 0.2526891860010755,
+    "rouge2": 0.13690362274116008,
+    "rougeL": 0.25116825853929314,
+    "rougeLsum": 0.25160714377163584
+  },
+  "bleu": {
+    "bleu": 0.2074365721453364,
+    "precisions": [
+      0.42798115858193536,
+      0.2245945945945946,
+      0.15939015939015938,
+      0.12085255987695012
+    ],
+    "brevity_penalty": 1.0,
+    "length_ratio": 1.1412807695935112,
+    "translation_length": 12101,
+    "reference_length": 10603
+  },
+  "rest": {
+    "exact_match": 0.003996003996003996,
+    "lev_dist": 36.77622377622377,
+    "mean_time": 0.1412087634845928,
+    "mean_energy": 19.32034965033655,
+    "std_time": 0.024858495063354007,
+    "std_energy": 7.952233459576671,
+    "total_energy": 19339.669999986887,
+    "total_time": 141.3499722480774,
+    "std_through": 13.564945231147227,
+    "mean_through": 108.57195790893184
+  },
+  "eval_time_s": 151.60858178138733
+}
